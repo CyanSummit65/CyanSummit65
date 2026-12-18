@@ -1,16 +1,32 @@
-## Hi there 👋
+# Greetings, I'm CyanSummit65
 
-<!--
-**CyanSummit65/CyanSummit65** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Programmer. Always tinkering.
 
-Here are some ideas to get you started:
+> Hey! Data scientist • traveling • Kotlin & Android 🌙
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Things I build with
+
+- Go & PostgreSQL
+- R
+- JavaScript
+- PHP
+- Rust
+- Python & FastAPI
+- C#
+
+### Who am I
+
+- 🌱 Learning Czech and Arabic
+- ⚡ Into blogging and music
+- 📍 Based in Berlin Germany
+
+### Beyond code
+
+- Into running and indie music
+- Always up for a good book recommendation
+
+_Always happy to talk shop._
+
+---
+
+_Any fool can write code that a computer can understand. — Martin Fowler_
